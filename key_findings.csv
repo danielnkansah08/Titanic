@@ -1,0 +1,9 @@
+Development set: 712 passengers; 38.3% survived.
+"Missing data: Cabin 77.1%, Age 19.9%, Embarked 2 rows."
+Sex: 74% of women survived vs 19% of men.
+"Class: survival was 65% (1st), 45% (2nd), 24% (3rd)."
+Sex x class: 1st/2nd-class women 94% vs 2nd/3rd-class men 14%.
+Children 0-12 survived at 60% vs 38% for older passengers.
+"Gender-only rule (""all women survive"") would score 78.9% accuracy: the benchmark models must beat."
+Passengers with a recorded cabin survived at 70% vs 29% without.
+All chi-square and Mann-Whitney tests above flag which associations are statistically significant.

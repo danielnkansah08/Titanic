@@ -1,0 +1,13 @@
+Feature,Type,Description,Unique values,Missing (n),Missing (%)
+PassengerId,ID,Passenger ID,891,0,0.0
+Survived,Binary (target),"1 = survived, 0 = died",2,0,0.0
+Pclass,Ordinal,"Ticket class (1 = 1st, 2 = 2nd, 3 = 3rd)",3,0,0.0
+Name,Text,Full name incl. title,891,0,0.0
+Sex,Categorical,male / female,2,0,0.0
+Age,Numeric,Age in years,88,177,19.9
+SibSp,Count,Number of siblings / spouses aboard,7,0,0.0
+Parch,Count,Number of parents / children aboard,7,0,0.0
+Ticket,Text,Ticket number,681,0,0.0
+Fare,Numeric,Ticket fare (pre-1970 British pounds),248,0,0.0
+Cabin,Text,Cabin number,147,687,77.1
+Embarked,Categorical,"Port: C = Cherbourg, Q = Queenstown, S = Southampton",3,2,0.2
